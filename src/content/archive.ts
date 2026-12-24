@@ -45,15 +45,6 @@ export const archive: ArchiveItem[] = [
     code: `${github}portifolio-flora`,
   },
   {
-    name: "Pede Um Docinho",
-    context: "Vitrine de doces",
-    text: "Catálogo com categorias e galeria de fotos por produto. O pedido segue pelo WhatsApp.",
-    group: "Sites e apps web",
-    stack: ["React", "Supabase"],
-    site: "https://pede-umdocinho.vercel.app",
-    code: `${github}pede-umdocinho`,
-  },
-  {
     name: "Meu Planejador Financeiro",
     context: "App que instala no celular",
     text: "Compara investimentos, calcula metas e guarda os dados no próprio aparelho.",
