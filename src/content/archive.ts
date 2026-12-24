@@ -70,12 +70,12 @@ export const archive: ArchiveItem[] = [
     code: `${github}Cadastro-Pessoas-React-Native`,
   },
   {
-    name: "Recursos Nativos",
+    name: "Galeria e Contatos",
     context: "Atividade de mobile",
     text: "Acesso à galeria e aos contatos, com pedido de permissão claro e tratamento de quando a pessoa recusa.",
     group: "Apps de celular",
     stack: ["React Native", "Expo"],
-    code: `${github}Acesso-a-Recursos-Nativos`,
+    code: `${github}Galeria-e-Contatos-React-Native`,
   },
   {
     name: "Calculadora de IMC",
