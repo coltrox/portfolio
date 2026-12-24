@@ -101,8 +101,7 @@ export const projects: Project[] = [
     result: "O projeto reúne app, painel web e automação com IA.",
     links: [
       { label: "Abrir o Nima", href: "https://adotenima.com.br" },
-      { label: "Código do app", href: "https://github.com/coltrox/app-nima" },
-      { label: "Código do painel", href: "https://github.com/coltrox/nima-web" },
+      { label: "Ver o código", href: "https://github.com/coltrox/nima" },
     ],
   },
   {

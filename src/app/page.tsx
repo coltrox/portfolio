@@ -107,7 +107,7 @@ export default function Home() {
               >
                 {lockEasy.name}
               </h2>
-              <div className="mt-14 grid gap-12 sm:mt-20 lg:grid-cols-[5fr_7fr] lg:gap-20">
+              <div className="mt-6 grid gap-8 sm:mt-20 sm:gap-12 lg:grid-cols-[5fr_7fr] lg:gap-20">
                 <div>
                   <p className="max-w-md text-2xl leading-snug sm:text-3xl sm:leading-snug">{lockEasy.summary}</p>
                   <p className="mt-6">
@@ -119,11 +119,11 @@ export default function Home() {
                 </div>
                 <ul>
                   {lockEasyDecisions.map((decision) => (
-                    <li key={decision.title} className="border-t border-white/30 py-6 last:pb-0">
-                      <h3 className="text-2xl leading-tight font-semibold tracking-tight sm:text-3xl">
+                    <li key={decision.title} className="border-t border-white/30 py-4 last:pb-0 sm:py-6">
+                      <h3 className="text-xl leading-tight font-semibold tracking-tight sm:text-3xl">
                         {decision.title}
                       </h3>
-                      <p className="mt-2 max-w-xl text-white/85">{decision.why}</p>
+                      <p className="mt-2 max-w-xl text-white/85 max-sm:hidden">{decision.why}</p>
                     </li>
                   ))}
                 </ul>
@@ -134,21 +134,21 @@ export default function Home() {
 
         {/* API: bloco escuro de um lado, regras do servidor do outro. */}
         <section aria-labelledby="nome-api" className="bg-surface lg:grid lg:grid-cols-[5fr_7fr]">
-          <div className="on-color flex flex-col justify-between gap-24 bg-ink px-5 py-12 text-white sm:px-8 lg:min-h-[44rem] lg:py-16 lg:pl-[max(2rem,calc((100vw-84rem)/2+2rem))]">
+          <div className="on-color flex flex-col justify-between gap-4 bg-ink px-5 py-14 sm:gap-24 sm:py-12 text-white sm:px-8 lg:min-h-[44rem] lg:py-16 lg:pl-[max(2rem,calc((100vw-84rem)/2+2rem))]">
             <p className="text-xl">TIC em Trilhas, com a Venturus, na ETEC</p>
             <div>
               <h2 id="nome-api" className="text-6xl leading-[0.95] font-semibold tracking-tighter sm:text-7xl xl:text-8xl">
                 API de Adoção de Pets
               </h2>
-              <p className="mt-6 max-w-sm text-xl">O back-end completo de uma plataforma de adoção.</p>
+              <p className="mt-6 max-w-sm text-2xl leading-snug sm:text-xl sm:leading-[1.4]">O back-end completo de uma plataforma de adoção.</p>
             </div>
           </div>
-          <div className="flex flex-col justify-between gap-14 px-5 py-14 sm:px-8 lg:px-20 lg:py-16">
-            <p className="reveal max-w-2xl font-display text-3xl leading-tight font-semibold tracking-tight sm:text-5xl sm:leading-[1.1]">
+          <div className="flex flex-col justify-between gap-8 px-5 py-10 sm:gap-14 sm:px-8 sm:py-14 lg:px-20 lg:py-16">
+            <p className="reveal max-w-2xl font-display text-2xl leading-tight font-semibold tracking-tight sm:text-5xl sm:leading-[1.1]">
               Sem responder o questionário, ninguém entra na fila. A regra fica na API, não na tela.
             </p>
             <div className="grid gap-10 sm:grid-cols-2">
-              <div>
+              <div className="max-sm:hidden">
                 <h3 className="text-xl font-semibold">O que ela cobre</h3>
                 <p className="mt-2 text-muted">
                   Tutores, questionário, animais com foto, fila de pedidos, doações e login com senha protegida por hash.
@@ -191,18 +191,16 @@ export default function Home() {
                   </div>
                 </div>
               </div>
-              <ul className="mt-16 grid gap-4 md:grid-cols-[6fr_4fr_4fr]">
-                {nimaParts.map((part, i) => (
+              <ul className="mt-8 grid sm:mt-16 sm:gap-4 md:grid-cols-3">
+                {nimaParts.map((part) => (
                   <li
                     key={part.name}
-                    className={`flex min-h-56 flex-col justify-between gap-10 rounded-panel p-6 sm:p-8 ${
-                      i === 0 ? "bg-[#ffc24b] text-[#0c2340]" : "bg-white/12"
-                    }`}
+                    className="flex flex-col justify-between gap-1 border-t border-white/30 py-4 last:pb-0 sm:min-h-56 sm:gap-10 sm:rounded-panel sm:border-0 sm:bg-white/12 sm:p-8 sm:last:pb-8"
                   >
-                    <h3 className="text-4xl leading-none font-semibold tracking-tight">{part.name}</h3>
+                    <h3 className="text-xl leading-tight font-semibold tracking-tight sm:text-4xl sm:leading-none">{part.name}</h3>
                     <div>
                       <p className="max-w-sm">{part.text}</p>
-                      <p className="mt-2 text-base">{part.stack}</p>
+                      <p className="mt-2 text-base max-sm:hidden">{part.stack}</p>
                     </div>
                   </li>
                 ))}
@@ -212,7 +210,7 @@ export default function Home() {
         </ViewTransition>
       </div>
 
-      <section id="mais" aria-labelledby="titulo-mais" className="py-24 sm:py-32">
+      <section id="mais" aria-labelledby="titulo-mais" className="py-16 sm:py-32">
         <Container>
           <h2 id="titulo-mais" className="mb-10 text-5xl leading-none font-semibold tracking-tight sm:text-7xl">
             Mais projetos
@@ -221,28 +219,28 @@ export default function Home() {
         </Container>
       </section>
 
-      <section aria-labelledby="titulo-pratica" className="bg-tint py-24 sm:py-32">
-        <Container className="grid gap-12 lg:grid-cols-[5fr_7fr] lg:gap-20">
+      <section aria-labelledby="titulo-pratica" className="bg-tint py-16 sm:py-32">
+        <Container className="grid gap-8 sm:gap-12 lg:grid-cols-[5fr_7fr] lg:gap-20">
           <h2
             id="titulo-pratica"
             className="self-start text-5xl leading-none font-semibold tracking-tight sm:text-7xl lg:sticky lg:top-16"
           >
             Como trabalho
           </h2>
-          <dl className="grid gap-14 sm:gap-20">
+          <dl className="grid gap-8 sm:gap-20">
             {practice.map((item) => (
               <div key={item.title} className="reveal">
-                <dt className="font-display text-3xl leading-tight font-semibold tracking-tight sm:text-5xl">
+                <dt className="font-display text-2xl leading-tight font-semibold tracking-tight sm:text-5xl">
                   {item.title}
                 </dt>
-                <dd className="mt-4 max-w-xl text-xl">{item.text}</dd>
+                <dd className="mt-2 max-w-xl sm:mt-4 sm:text-xl">{item.text}</dd>
               </div>
             ))}
           </dl>
         </Container>
       </section>
 
-      <section id="sobre" aria-labelledby="titulo-sobre" className="py-24 sm:py-32">
+      <section id="sobre" aria-labelledby="titulo-sobre" className="py-16 sm:py-32">
         <Container>
           <h2 id="titulo-sobre" className="text-5xl leading-none font-semibold tracking-tight sm:text-7xl">
             Sobre mim
@@ -251,14 +249,14 @@ export default function Home() {
             Sou técnico em Desenvolvimento de Sistemas e começo Cibersegurança na PUC-Campinas em 2027. Gosto de cuidar
             de todas as partes: a interface, a API, o banco de dados e o sistema no ar.
           </p>
-          <div className="mt-20 grid gap-16 lg:grid-cols-2 lg:gap-20">
+          <div className="mt-12 grid gap-12 sm:mt-20 sm:gap-16 lg:grid-cols-2 lg:gap-20">
             <div>
               <h3 className="text-2xl font-semibold tracking-tight">O que eu uso</h3>
               <dl className="mt-6 grid gap-6">
                 {tools.map((tool) => (
                   <div key={tool.area}>
                     <dt className="text-muted">{tool.area}</dt>
-                    <dd className="text-2xl leading-snug font-medium">{tool.items}</dd>
+                    <dd className="text-xl leading-snug font-medium sm:text-2xl">{tool.items}</dd>
                   </div>
                 ))}
               </dl>
@@ -269,7 +267,7 @@ export default function Home() {
                 {education.map((item) => (
                   <li key={item.title} className="grid gap-x-6 sm:grid-cols-[1fr_auto]">
                     <p className="font-medium">{item.title}</p>
-                    <p className="text-muted sm:row-span-2 sm:text-right">{item.when}</p>
+                    <p className="text-muted max-sm:order-last sm:row-span-2 sm:text-right">{item.when}</p>
                     <p className="text-muted">{item.place}</p>
                   </li>
                 ))}

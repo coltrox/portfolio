@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 const links = [
   { href: "/#projetos", label: "Projetos" },
   { href: "/#sobre", label: "Sobre" },
-  { href: "/sistema", label: "Sistema" },
+  { href: "/sistema", label: "Sistema", desktopOnly: true },
   { href: "/#contato", label: "Contato" },
 ];
 
@@ -34,15 +34,15 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         >
           Pular para o conteúdo
         </a>
-        <header>
-          <Container className="flex flex-wrap items-center justify-between gap-x-6 py-4">
-            <Link href="/" className="inline-flex min-h-11 items-center font-display text-xl font-semibold">
+        <header className="max-sm:sticky max-[359px]:static max-sm:top-0 max-sm:z-40 max-sm:border-b max-sm:border-line max-sm:bg-ground">
+          <Container className="flex flex-wrap items-center justify-between gap-x-4 py-1.5 sm:gap-x-6 sm:py-4">
+            <Link href="/" className="inline-flex min-h-11 items-center font-display text-lg font-semibold sm:text-xl">
               Pedro Coltro
             </Link>
             <nav aria-label="Principal">
               <ul className="flex gap-4 text-base sm:gap-7">
                 {links.map((link) => (
-                  <li key={link.href}>
+                  <li key={link.href} className={link.desktopOnly ? "max-sm:hidden" : undefined}>
                     <Link
                       href={link.href}
                       className="inline-flex min-h-11 items-center underline decoration-transparent underline-offset-8 transition-colors duration-200 hover:decoration-accent"
@@ -62,7 +62,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           id="contato"
           className="on-color bg-accent text-white"
         >
-          <Container className="grid gap-16 py-20 sm:py-28 lg:grid-cols-[8fr_4fr] lg:items-end">
+          <Container className="grid gap-10 py-16 sm:gap-16 sm:py-28 lg:grid-cols-[8fr_4fr] lg:items-end">
             <div>
               <h2 className="text-6xl leading-[0.95] font-semibold tracking-tight sm:text-8xl">Vamos conversar?</h2>
               <p className="mt-6 max-w-lg text-xl">Busco uma vaga para construir produtos, no front-end e no back-end.</p>
@@ -86,6 +86,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
                   </a>
                 </li>
               ))}
+              <li className="sm:hidden">
+                <Link
+                  href="/sistema"
+                  className="inline-flex min-h-12 items-center text-xl font-medium underline decoration-white/40 underline-offset-8"
+                >
+                  Sistema visual do site
+                </Link>
+              </li>
             </ul>
           </Container>
         </footer>

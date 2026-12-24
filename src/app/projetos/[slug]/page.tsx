@@ -34,7 +34,7 @@ export default async function CasePage({ params }: PageProps<"/projetos/[slug]">
             >
               {project.name}
             </h1>
-            <div className="mt-14 grid gap-10 sm:mt-20 lg:grid-cols-[7fr_5fr] lg:items-end">
+            <div className="mt-8 grid gap-8 sm:mt-20 sm:gap-10 lg:grid-cols-[7fr_5fr] lg:items-end">
               <p className="max-w-2xl text-2xl leading-snug sm:text-4xl sm:leading-snug">{project.summary}</p>
               <dl className="grid gap-5 sm:grid-cols-2">
                 <div>
@@ -52,19 +52,19 @@ export default async function CasePage({ params }: PageProps<"/projetos/[slug]">
       </ViewTransition>
 
 
-      <Container className="py-24 sm:py-32">
+      <Container className="py-16 sm:py-32">
         <h2 className="text-2xl font-semibold tracking-tight">O problema</h2>
-        <p className="mt-6 max-w-5xl font-display text-3xl leading-tight font-semibold tracking-tight sm:text-5xl sm:leading-[1.15]">
+        <p className="mt-6 max-w-5xl font-display text-2xl leading-tight font-semibold tracking-tight sm:text-5xl sm:leading-[1.15]">
           {project.problem}
         </p>
       </Container>
 
-      <section aria-labelledby="titulo-decisoes" className="border-y border-line bg-surface py-24 sm:py-32">
+      <section aria-labelledby="titulo-decisoes" className="border-y border-line bg-surface py-16 sm:py-32">
         <Container>
           <h2 id="titulo-decisoes" className="text-5xl leading-none font-semibold tracking-tight sm:text-7xl">
             {project.decisionsTitle ?? "Decisões"}
           </h2>
-          <div className="mt-16 grid gap-20 sm:gap-28">
+          <div className="mt-10 grid gap-12 sm:mt-16 sm:gap-28">
             {project.decisions.map((decision) =>
               decision.discarded ? (
               <div key={decision.title} className="reveal">
@@ -84,8 +84,8 @@ export default async function CasePage({ params }: PageProps<"/projetos/[slug]">
               </div>
               ) : (
                 <div key={decision.title} className="reveal grid gap-4 md:grid-cols-[5fr_7fr] md:gap-16">
-                  <h3 className="text-3xl leading-tight font-semibold tracking-tight sm:text-4xl">{decision.title}</h3>
-                  <p className="max-w-2xl text-xl">{decision.why}</p>
+                  <h3 className="text-2xl leading-tight font-semibold tracking-tight sm:text-4xl">{decision.title}</h3>
+                  <p className="max-w-2xl sm:text-xl">{decision.why}</p>
                 </div>
               ),
             )}
@@ -93,13 +93,13 @@ export default async function CasePage({ params }: PageProps<"/projetos/[slug]">
         </Container>
       </section>
 
-      <Container className="py-24 sm:py-32">
+      <Container className="py-16 sm:py-32">
         <h2 className="text-5xl leading-none font-semibold tracking-tight sm:text-7xl">Cores do projeto</h2>
         <ul className="mt-12 grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 lg:grid-cols-[3fr_2fr_2fr_1fr_1fr_1fr]">
           {project.tokens.map((token) => (
             <li key={token.name} className="min-w-0">
               <div
-                className="h-36 rounded-panel border border-ink/10 lg:h-72"
+                className="h-20 rounded-panel sm:h-36 border border-ink/10 lg:h-72"
                 style={{ background: token.value }}
               />
               <p className="mt-3 text-base font-medium break-words">{token.name.replace(/^--/, "")}</p>
@@ -109,7 +109,7 @@ export default async function CasePage({ params }: PageProps<"/projetos/[slug]">
         </ul>
       </Container>
 
-      <section aria-labelledby="titulo-resultado" className="bg-tint py-24 sm:py-32">
+      <section aria-labelledby="titulo-resultado" className="bg-tint py-16 sm:py-32">
         <Container>
           <h2 id="titulo-resultado" className="text-2xl font-semibold tracking-tight">
             Onde chegou
