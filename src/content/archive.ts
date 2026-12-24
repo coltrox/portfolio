@@ -49,7 +49,7 @@ export const archive: ArchiveItem[] = [
     group: "Sites e apps web",
     stack: ["JavaScript", "PWA"],
     site: "https://finance-vo.vercel.app",
-    code: `${github}finance-vo`,
+    code: `${github}Planejador-Financeiro`,
   },
   {
     name: "Painel IoT",
