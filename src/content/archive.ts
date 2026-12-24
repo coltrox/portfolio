@@ -68,7 +68,7 @@ export const archive: ArchiveItem[] = [
     text: "App que mostra temperatura e umidade e comanda a luz por MQTT, com histórico das leituras e um simulador do aparelho.",
     group: "Destaque",
     stack: ["React Native", "Expo", "MQTT"],
-    code: `${github}AppIoTMQTT`,
+    code: `${github}Painel-IoT-MQTT`,
   },
   {
     name: "Cadastro de Pessoas",
