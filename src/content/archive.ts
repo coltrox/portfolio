@@ -41,7 +41,6 @@ export const archive: ArchiveItem[] = [
     group: "Sites e apps web",
     stack: ["HTML", "CSS", "JavaScript"],
     site: "https://portifolio-flora.vercel.app",
-    code: `${github}portifolio-flora`,
   },
   {
     name: "Meu Planejador Financeiro",
