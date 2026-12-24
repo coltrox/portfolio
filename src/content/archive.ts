@@ -112,12 +112,12 @@ export const archive: ArchiveItem[] = [
     code: `${github}Snake-Game`,
   },
   {
-    name: "Projeto Multidisciplinar",
+    name: "Resumos Escolares",
     context: "Trabalho escolar em equipe",
-    text: "Orientação a objetos aplicada a temas de geografia, história e biologia.",
+    text: "Resumos de história, geografia e biologia no terminal, feitos com orientação a objetos.",
     group: "Back-end e Java",
     stack: ["Java"],
-    code: `${github}Projeto-Educacional-Multidisciplinar`,
+    code: `${github}Resumos-Escolares`,
   },
   {
     name: "Cadastro em Java Swing",
