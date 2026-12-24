@@ -158,7 +158,7 @@ export default function Home() {
                 <h3 className="text-xl font-semibold">Projeto em equipe</h3>
                 <p className="mt-2 text-muted">Node.js, Express, Sequelize, PostgreSQL, JWT</p>
                 <a
-                  href="https://github.com/coltrox/Api-App-Adocao"
+                  href="https://github.com/coltrox/Api-Adocao-Animais"
                   aria-label="Ver o código da API de Adoção de Pets"
                   className="mt-4 inline-flex min-h-12 items-center text-xl font-medium text-accent underline underline-offset-8 hover:text-ink"
                 >
