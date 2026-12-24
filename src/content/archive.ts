@@ -33,7 +33,6 @@ export const archive: ArchiveItem[] = [
     group: "Destaque",
     stack: ["React", "Vite", "GSAP"],
     site: "https://julianasoaresdacosta.com.br",
-    code: `${github}julianacosta-adv`,
   },
   {
     name: "by flora studio",
