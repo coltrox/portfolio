@@ -44,8 +44,8 @@ export const archive: ArchiveItem[] = [
   },
   {
     name: "Meu Planejador Financeiro",
-    context: "App que instala no celular",
-    text: "Compara investimentos, calcula metas e guarda os dados no próprio aparelho.",
+    context: "Projeto social de acessibilidade",
+    text: "Projeto social de acessibilidade. Fiz para o meu avô, que não enxerga bem, cuidar do próprio dinheiro. Tem letras grandes, alto contraste e textos simples, no celular e no computador.",
     group: "Sites e apps web",
     stack: ["JavaScript", "PWA"],
     site: "https://finance-vo.vercel.app",
