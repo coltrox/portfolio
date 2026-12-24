@@ -76,7 +76,7 @@ export const archive: ArchiveItem[] = [
     text: "Criação, edição e busca em tempo real, com avisos de carregamento e de erro de conexão.",
     group: "Apps de celular",
     stack: ["React Native", "Expo"],
-    code: `${github}MeuCrud`,
+    code: `${github}Cadastro-Pessoas-React-Native`,
   },
   {
     name: "Recursos Nativos",
