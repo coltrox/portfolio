@@ -125,6 +125,6 @@ export const archive: ArchiveItem[] = [
     text: "Formulário com validação dos campos e gravação em arquivo de texto.",
     group: "Back-end e Java",
     stack: ["Java", "Swing"],
-    code: `${github}Api-Swing-Java`,
+    code: `${github}Cadastro-Java-Swing`,
   },
 ];
