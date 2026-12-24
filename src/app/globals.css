@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-instrument);
+  --font-display: var(--font-bricolage);
+}
+
+@theme {
+  --color-ground: #f6f8f7;
+  --color-surface: #ffffff;
+  --color-ink: #141a18;
+  --color-muted: #55605b;
+  --color-line: #d9dfdc;
+  --color-accent: #0f5c46;
+  --color-accent-strong: #0a4534;
+  --color-tint: #dfeae5;
+  --radius-panel: 12px;
+  --ease-out-soft: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+html {
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background: var(--color-ground);
+  color: var(--color-ink);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+.on-color :focus-visible,
+.on-color:focus-visible {
+  outline-color: #ffffff;
+}
+
+/* Movimento: só transform. Sem JS ou sem suporte, o texto já está no lugar. */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  .enter {
+    animation: enter 700ms var(--ease-out-soft) backwards;
+    animation-delay: calc(var(--i, 0) * 80ms);
+  }
+
+  @supports (animation-timeline: view()) {
+    .reveal {
+      animation: enter linear backwards;
+      animation-timeline: view();
+      animation-range: entry 0% entry 60%;
+    }
+  }
+}
+
+@keyframes enter {
+  from {
+    transform: translateY(28px);
+  }
+}
+
+::view-transition-group(.panel) {
+  animation-duration: 420ms;
+  animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}
